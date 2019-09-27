@@ -7,7 +7,9 @@
 :caution-caption: :fire:
 :warning-caption: :warning:
 
-== Configuration
+== Configuration 
+
+See https://logback.qos.ch/manual/configuration.html[here]
 
 Steps of Logback to initialize itself:
 
@@ -18,4 +20,5 @@ Steps of Logback to initialize itself:
 * auto-configuration (last ditch efford) using BasicConfigurator
 
 
- 
+=== Config XML
+
