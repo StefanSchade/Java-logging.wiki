@@ -1,1 +1,21 @@
-...
+:sectnums:
+:sectlinks:
+
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+
+== Configuration
+
+Steps of Logback to initialize itself:
+
+* search classpath for `logback-test.xml` 
+* search classpath for `logback.groovy` 
+* search classpath for `logback.xml`
+* use for configurator with https://github.com/StefanSchade/Java-Core-Small-Issues/wiki/ServiceLoader[service provider loading facility]
+* auto-configuration (last ditch efford) using BasicConfigurator
+
+
+ 
