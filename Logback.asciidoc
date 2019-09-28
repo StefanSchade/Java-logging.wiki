@@ -65,6 +65,7 @@ compare java packages
 Root logger sits at the top of the hierachy, it can not be retrieved by name, it is alyays present.
 
 === Pattern defines Layout
+See https://logback.qos.ch/manual/layouts.html#conversionWord[here]
 
 * _%d{HH:mm:ss.SSS}_ – a timestamp with hours, minutes, seconds and milliseconds
 * _[%thread]_ – the thread name generating the log message, surrounded by square brackets
