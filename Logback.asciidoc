@@ -20,7 +20,7 @@ Steps of Logback to initialize itself:
 * auto-configuration (last ditch efford) using BasicConfigurator
 
 
-=== Config XML
+=== Config XML Example
 
 example
 
