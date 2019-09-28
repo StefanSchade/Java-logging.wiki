@@ -73,3 +73,6 @@ See https://logback.qos.ch/manual/layouts.html#conversionWord[here]
 * _%logger{36}_ – the name of the logger, truncated to 35 characters
 * _%msg%n_ – the log messages followed by the platform dependent line separator character
 
+=== logging to a file
+
+later
