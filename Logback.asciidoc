@@ -41,3 +41,34 @@ example
   </root>
 </configuration>
 ----
+
+element explanation:
+
+* level: Severety and Priority 
+* appender:
+* encoder-pattern:
+
+Control at runtime
+
+* logger captures information
+* appender prints it to destinations
+* layout transforms incoming invent to string (application specific implementation possible)
+
+=== Logger name
+
+Hierachical structure
+* logger names are case sensitive
+* Logger is said to be an ancester of another logger, if its name followed by a dot is a prefix of the descendent logger
+* Logger is said to be an parent of another logger, if there are no other ancesters between itself and the descendent.
+compare java packages
+
+Root logger sits at the top of the hierachy, it can not be retrieved by name, it is alyays present.
+
+=== Pattern defines Layout
+
+* _%d{HH:mm:ss.SSS}_ – a timestamp with hours, minutes, seconds and milliseconds
+* _[%thread]_ – the thread name generating the log message, surrounded by square brackets
+* _%-5level_ – the level of the logging event, padded to 5 characters
+* _%logger{36}_ – the name of the logger, truncated to 35 characters
+* _%msg%n_ – the log messages followed by the platform dependent line separator character
+
