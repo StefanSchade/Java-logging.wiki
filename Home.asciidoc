@@ -10,12 +10,21 @@
 
 == Maven Dependency
 
-* dependencies (details in https://mvnrepository.com/[mvn repo])
+* add dependency for logback-classic (details in https://mvnrepository.com/[mvn repo])
+* SLF4J does not need to be added as it is a transitive dependency of logback classic
 
-* SLF4J
-* logback
+== Create Logger
 
+[source, java]
+----
+import org.slf4j.Logger
 
+public static final Logger log = LoggerFactory.getLogger(CurrentClass.class);
+----
+
+in Spring use the annotation @SLF4J with the class
 
 == Configure Logback
+
+
 
