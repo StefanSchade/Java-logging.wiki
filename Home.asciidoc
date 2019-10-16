@@ -10,7 +10,10 @@
 
 == Maven Dependency
 
-* Specify dependencies: SLF4J & Logback (see mvnrepository.com[mvnrepo]
+* dependencies (details in https://mvnrepository.com/[mvn repo])
+
+* SLF4J
+* logback
 
 
 
