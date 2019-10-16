@@ -66,4 +66,6 @@ steps to configuration see http://logback.qos.ch/manual/configuration.html[here]
 
 
 There is child-parent relationship between loggers
+Root logger is ancestor to all, it can not be retrieved 
+
 
