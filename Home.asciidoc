@@ -15,6 +15,8 @@
 
 == Create Logger
 
+for the api see http://www.slf4j.org/apidocs/index.html[here]
+
 [source, java]
 ----
 import org.slf4j.Logger
@@ -25,6 +27,16 @@ public static final Logger log = LoggerFactory.getLogger(CurrentClass.class);
 in Spring use the annotation @SLF4J with the class
 
 == Configure Logback
+
+By default, logback uses minimal configuration. 
+
+Logback can be configured in the following ways
+
+* pragmatically
+* xml
+* groovy
+
+steps to configuration see http://logback.qos.ch/manual/configuration.html[here]
 
 
 
