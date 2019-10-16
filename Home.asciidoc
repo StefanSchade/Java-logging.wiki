@@ -59,3 +59,11 @@ steps to configuration see http://logback.qos.ch/manual/configuration.html[here]
 </configuration>
 ----
 
+* loggers (responsible for capturing logging info)
+  * level (info debug warning)
+* appenders (repsonsible for output to different destinations)
+* layouts ()
+
+
+There is child-parent relationship between loggers
+
