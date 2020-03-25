@@ -32,7 +32,7 @@ By default, logback uses minimal configuration.
 
 Logback can be configured in the following ways
 
-* pragmatically
+* programatically
 * xml
 * groovy
 
